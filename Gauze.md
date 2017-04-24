@@ -1,0 +1,2 @@
+This is a sample of the output from Gauze when it notices a file has been modified.
+![Gauze Output Screenshot](https://lh3.googleusercontent.com/-vmbfRyiJOLA/WP1bZmWdp8I/AAAAAAAAAAI/iSu_tat6c0EAkfPMmYHTdXKOuHtL314tACL0B/h1056/2017-04-23.png)
